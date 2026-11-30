@@ -1,0 +1,15 @@
+{
+ "name": "Friendlies 벽화·코트·배경 이미지 (19장)",
+ "slug": "friendlies-paintings",
+ "zip": "friendlies-paintings.zip",
+ "file": "friendlies-paintings/friendlies-paintings.zip",
+ "author": "Patch (blendi)",
+ "url": "https://patch.gg/games/blendi/friendlies",
+ "license": "CC0",
+ "attr": "optional: Patch (blendi), CC0",
+ "date": "2026-11-30",
+ "tags": "texture,painting,mural,graffiti,backdrop,court,ai-generated,patch,jpg",
+ "notes": "Friendlies 전용 생성 이미지 JPG 19장: 콘크리트 코트, 낮은 벽 벽화 15장, 하늘·산·만 배경, 만 측면, 땅 그림, 로딩 이미지(게임 타이틀 스틸); AI 생성(Nano Banana 2.1); 저장소 LICENSE-ART가 CC0 명시; 해상도 최대 4096px 급",
+ "preview": "preview.jpg",
+ "kind": "2D 텍스처"
+}

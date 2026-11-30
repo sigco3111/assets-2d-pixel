@@ -1,0 +1,3 @@
+Source: https://github.com/sigco3111/friendlies-ko (LICENSE-ART, ASSETS.md)
+License: CC0 1.0 (paintings and loading picture)
+Checked: 2026-11-30
