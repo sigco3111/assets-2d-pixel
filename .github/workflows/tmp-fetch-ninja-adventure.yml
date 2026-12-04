@@ -1,0 +1,104 @@
+name: tmp-fetch-ninja-adventure
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: install deps
+        run: pip install -q requests pillow
+      - name: fetch itch free download
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import re, os, json, subprocess, zipfile, requests
+          from PIL import Image
+          BASE = "https://pixel-boy.itch.io/ninja-adventure-asset-pack"
+          UA = {"User-Agent": "Mozilla/5.0"}
+          s = requests.Session()
+          s.headers.update(UA)
+          r = s.get(BASE + "/purchase"); r.raise_for_status()
+          def csrf(t):
+              m = re.search(r'name="csrf_token"[^>]*value="([^"]+)"', t) or re.search(r'value="([^"]+)"[^>]*name="csrf_token"', t)
+              return m.group(1)
+          tok = csrf(r.text)
+          AJ = {"X-Requested-With": "XMLHttpRequest", "Referer": BASE + "/purchase", "Origin": "https://pixel-boy.itch.io"}
+          r = s.post(BASE + "/download_url", data={"csrf_token": tok}, headers=AJ); r.raise_for_status()
+          dl = r.json()["url"]
+          dltok = dl.split("/download/")[1]
+          print("step2 ok")
+          r = s.get(dl, headers={"Referer": BASE + "/purchase"}); r.raise_for_status()
+          tok3 = csrf(r.text)
+          assert "21032953" in r.text
+          print("step3 ok")
+          r = s.post(BASE + "/file/21032953", params={"source": "game_download", "download_token": dltok}, data={"csrf_token": tok3}, headers=AJ)
+          print("step4 status", r.status_code)
+          r.raise_for_status()
+          signed = r.json()["url"]
+          os.makedirs("out", exist_ok=True)
+          zpath = "out/ninja-adventure-asset-pack.zip"
+          with requests.get(signed, stream=True, timeout=600) as z:
+              z.raise_for_status()
+              with open(zpath, "wb") as f:
+                  for chunk in z.iter_content(1 << 20):
+                      f.write(chunk)
+          size = os.path.getsize(zpath)
+          print("zip bytes", size)
+          with zipfile.ZipFile(zpath) as zf:
+              bad = zf.testzip()
+              print("zip testzip", bad, "entries", len(zf.namelist()))
+              assert bad is None
+          # preview from og:image
+          page = s.get(BASE).text
+          m = re.search(r'property="og:image"\s+content="([^"]+)"', page) or re.search(r'content="([^"]+)"\s+property="og:image"', page)
+          img = s.get(m.group(1)); img.raise_for_status()
+          ip = "out/preview-src"
+          open(ip, "wb").write(img.content)
+          im = Image.open(ip).convert("RGBA")
+          os.makedirs("previews", exist_ok=True)
+          pp = "previews/ninja-adventure-asset-pack.png"
+          for maxw in (1200, 900, 700, 500):
+              t = im.copy(); t.thumbnail((maxw, maxw)); t.save(pp, optimize=True)
+              if os.path.getsize(pp) <= 1024 * 1024:
+                  break
+          print("preview bytes", os.path.getsize(pp))
+          # license and meta
+          d = "ninja-adventure-asset-pack"
+          os.makedirs(d, exist_ok=True)
+          open(d + "/LICENSE-SOURCE.txt", "w", encoding="utf-8").write(
+              "Name: Ninja Adventure - Asset Pack\n"
+              "Source URL: https://pixel-boy.itch.io/ninja-adventure-asset-pack\n"
+              "Author: pixel-boy\n"
+              "License: CC0\n"
+              "Collected: 2026-12-04 (owner request)\n")
+          meta = {"name": "Ninja Adventure - Asset Pack", "source_url": "https://pixel-boy.itch.io/ninja-adventure-asset-pack",
+                  "author": "pixel-boy", "license": "CC0", "file": "releases/download/ninja-adventure-asset-pack-v1/ninja-adventure-asset-pack.zip",
+                  "bytes": size}
+          json.dump(meta, open(d + "/meta.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+          os.replace(zpath, "out/ninja-adventure-asset-pack.zip")
+          subprocess.run(["gh", "release", "create", "ninja-adventure-asset-pack-v1", "out/ninja-adventure-asset-pack.zip",
+                          "--repo", "sigco3111/assets-2d-pixel", "--title", "Ninja Adventure - Asset Pack",
+                          "--notes", "Source: https://pixel-boy.itch.io/ninja-adventure-asset-pack (pixel-boy, CC0)"], check=True)
+          print("release ok")
+          subprocess.run(["git", "config", "user.name", "github-actions[bot]"], check=True)
+          subprocess.run(["git", "config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"], check=True)
+          subprocess.run(["git", "add", pp, d], check=True)
+          subprocess.run(["git", "commit", "-m", "Add Ninja Adventure - Asset Pack metadata, preview, license"], check=True)
+          subprocess.run(["git", "push", "origin", "HEAD:main"], check=True)
+          print("push ok")
+          PY
+      - name: remove self
+        run: |
+          git rm -q .github/workflows/tmp-fetch-ninja-adventure.yml
+          git commit -m "remove tmp-fetch-ninja-adventure"
+          git push origin HEAD:main
