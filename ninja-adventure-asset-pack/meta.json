@@ -1,8 +1,1 @@
-{
-  "name": "Ninja Adventure - Asset Pack",
-  "source_url": "https://pixel-boy.itch.io/ninja-adventure-asset-pack",
-  "author": "pixel-boy",
-  "license": "CC0",
-  "file": "releases/download/ninja-adventure-asset-pack-v1/ninja-adventure-asset-pack.zip",
-  "bytes": 94634752
-}
+{"name":"Ninja Adventure - Asset Pack","slug":"ninja-adventure-asset-pack","author":"pixel-boy","url":"https://pixel-boy.itch.io/ninja-adventure-asset-pack","license":"CC0","file":"release:ninja-adventure-asset-pack-v1/ninja-adventure-asset-pack.zip","attr":"optional: pixel-boy (itch.io), CC0","date":"2026-12-04","tags":"2D,pixel,ninja,topdown,rpg,characters,monsters,tileset,sfx,music,ui,font,cc0","notes":"itch.io 무료 CC0 탑다운 닌자 테마 팩: 캐릭터 50+, 몬스터 30+, 보스 9, 아이템 60+, 타일셋, 효과음 100+, 음악 37, UI, 이펙트, 폰트 2. 팩 zip 약 90MB(Release). Godot 예제 프로젝트 zip은 제외. 소유자 요청 수집","preview":"preview.png","kind":"2D 스프라이트"}
