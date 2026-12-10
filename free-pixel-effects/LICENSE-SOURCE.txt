@@ -1,0 +1,4 @@
+라이선스 근거 기록 (free-pixel-effects)
+- Godot Asset Store 페이지 라이선스 표기: CC0
+- 페이지: https://store.godotengine.org/asset/cs5475/free-pixel-effects/
+- 확인일: 2026-12-10

@@ -1,0 +1,4 @@
+라이선스 근거 기록 (legacy-fantasy-forest-sidescroller)
+- Godot Asset Store 페이지 라이선스 표기: Apache-2.0
+- 페이지: https://store.godotengine.org/asset/anokolisa/free-pixel-art-asset-pack-sidescroller-fantasy-16x16-forest-sprites/
+- 확인일: 2026-12-10
