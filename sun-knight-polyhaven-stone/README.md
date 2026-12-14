@@ -12,4 +12,4 @@
 
 [Poly Haven 라이선스](https://polyhaven.com/license): [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). 상업적 사용·수정·재배포 가능. 출처 표기는 의무가 아니지만, 위에 원본과 제작자를 남겼습니다. 이 라이선스는 이 팩의 공식 텍스처에만 해당하며, 게임의 다른 아트나 코드를 포함하지 않습니다.
 
-다운로드: [sun-knight-polyhaven-stone.zip](sun-knight-polyhaven-stone.zip)
+다운로드: [sun-knight-polyhaven-stone.zip](1-sun-knight-polyhaven-stone.zip)
