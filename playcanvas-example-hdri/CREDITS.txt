@@ -1,0 +1,10 @@
+PlayCanvas 엔진 한국어판 예제 HDRI
+================================
+출처: https://github.com/playcanvas/engine (examples/assets/hdri)
+한국어판: https://github.com/sigco3111/playcanvas-engine-ko
+
+empty-room.hdr        - Poly Haven "small_empty_room_2"  https://polyhaven.com/a/small_empty_room_2   CC BY 4.0
+st-peters-square.hdr  - Poly Haven "st_peters_square_night" https://polyhaven.com/a/st_peters_square_night CC BY 4.0
+wide-street.hdr       - Poly Haven "wide_street_02"      https://polyhaven.com/a/wide_street_02      CC BY 4.0
+
+수집: 2026-12-28, sigco3111 (Instinct)

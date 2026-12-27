@@ -1,0 +1,4 @@
+라이선스: CC BY 4.0 (HDRI 3종, 표기 필수)
+- 표기: Poly Haven 원본 링크와 저작자 표기 (각 .txt 파일 참고)
+- 상업적 사용·수정·재배포: 허용
+출처: playcanvas/engine examples/assets/hdri → sigco3111/playcanvas-engine-ko, 2026-12-28 수집.
