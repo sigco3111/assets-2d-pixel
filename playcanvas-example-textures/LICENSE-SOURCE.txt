@@ -1,0 +1,4 @@
+라이선스: CC0 1.0 (ambientCG·Poly Haven·motionforge·Davis3D) / MIT (spite cross-hatching, PlayCanvas 생성 이펙트)
+- CC0: 표기 불필요, 상업적 사용·수정·재배포 자유
+- MIT: 저작권 고지 유지 (hatch, lens-flare, vfx)
+출처: playcanvas/engine examples/assets/textures → sigco3111/playcanvas-engine-ko, 2026-12-28 수집.

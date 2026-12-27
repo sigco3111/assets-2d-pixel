@@ -1,0 +1,15 @@
+PlayCanvas 엔진 한국어판 예제 텍스처·이펙트
+========================================
+출처: https://github.com/playcanvas/engine (examples/assets/textures)
+한국어판: https://github.com/sigco3111/playcanvas-engine-ko
+
+bricks076a/  - ambientCG "Bricks076A" (https://ambientcg.com/view?id=Bricks076A) CC0
+ground092c/  - ambientCG "Ground092C" (https://ambientcg.com/view?id=Ground092C) CC0
+terrain/     - Poly Haven CC0 (aerial_grass_rock, sparse_grass, dirt_aerial_02, aerial_rocks_02, aerial_beach_01, rock_face_03)
+               + motionforgepictures Canyon & River Height Map (CC0)
+caustics.jpg - "Caustic Lighting" by Davis3D, https://opengameart.org/content/caustic-lighting, CC0
+hatch-*.jpg  - https://github.com/spite/cross-hatching, MIT
+lens-flare/  - PlayCanvas Engine 절차 생성(numpy), MIT
+vfx/         - PlayCanvas Engine 절차 생성(utils/generate-vfx-textures.mjs), MIT
+
+수집: 2026-12-28, sigco3111 (Instinct)

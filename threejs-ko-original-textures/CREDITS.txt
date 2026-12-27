@@ -1,0 +1,12 @@
+three.js 한국어판 자체 제작 2D 텍스처
+===================================
+
+제작: sigco3111 (생성: Instinct)
+원본 위치: https://github.com/sigco3111/three.js-ko
+ - examples/textures/ko-block-terrain/ (atlas.png, dirt.png, grass.png, grass_dirt.png)
+ - examples/textures/ko-procedural-flare/ (glow.png, glow-alpha.png, halo.png)
+
+원본 three.js 예제가 쓰던 ROME의 렌즈플레어(CC BY-NC-SA 3.0)와 Flourish·Painterly Pack 복셀 아트는
+이 텍스처들의 생성에 쓰이지 않았습니다(원본 저장소 files/ko/replacement-art.md).
+
+라이선스: 자체 제작, 조건 없이 사용 가능. 표기 불필요.
