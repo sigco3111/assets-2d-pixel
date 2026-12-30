@@ -1,0 +1,18 @@
+Parking game - https://github.com/DanielVasiliev/Parking-Game-v0 (textures/)
+Every surface is made from a Poly Haven surface published under CC0 - https://polyhaven.com/license
+No credit is required.
+
+cobble  - patterned_cobblestone        https://polyhaven.com/a/patterned_cobblestone
+slab    - large_grey_tiles             https://polyhaven.com/a/large_grey_tiles
+asphalt - asphalt_04                   https://polyhaven.com/a/asphalt_04
+gravel  - gravel_floor_02              https://polyhaven.com/a/gravel_floor_02
+roof    - clay_roof_tiles_02           https://polyhaven.com/a/clay_roof_tiles_02
+plaster - red_plaster_weathered        https://polyhaven.com/a/red_plaster_weathered
+peel    - rough_plaster_broken         https://polyhaven.com/a/rough_plaster_broken
+brick   - damaged_plaster              https://polyhaven.com/a/damaged_plaster
+detail-a - blue_painted_planks, dark_wood, concrete_floor_worn_001 (one per colour channel)
+detail-b - green_metal_rust, caban, bark_platanus (one per colour channel)
+
+1K originals downloaded 2026-12-26 from https://github.com/zuujis-cc0 (repositories polyhaven-textures-*),
+then converted with the game's tools/textures.py: colour to webp (AO multiplied in, sRGB), slope and height
+packed into the -relief.jpg files. Collection date 2026-12-31.

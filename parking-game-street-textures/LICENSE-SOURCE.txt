@@ -1,0 +1,11 @@
+License: CC0 1.0 Universal (public domain dedication)
+Applies to: every file in this pack, as a derivative of Poly Haven surfaces published under CC0.
+
+Basis: textures/SOURCES.md in https://github.com/DanielVasiliev/Parking-Game-v0 states that every texture is
+made from a Poly Haven surface published under CC0 (https://polyhaven.com/license): free for any use,
+including games that are sold, with no credit required.
+
+CC0 1.0 full text: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+Collected 2026-12-31 by sigco3111 asset library. Files are unchanged copies of the repository's textures/.
+The two menu-* pictures of the original repository are NOT included (the author's own work, not CC0).

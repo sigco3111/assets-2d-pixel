@@ -1,0 +1,16 @@
+{
+ "name": "주차 게임 거리·건물 텍스처 8종 + 디테일 2종 (CC0)",
+ "slug": "parking-game-street-textures",
+ "zip": "parking-game-street-textures.zip",
+ "file": "parking-game-street-textures/parking-game-street-textures.zip",
+ "author": "Poly Haven · Daniel Vasiliev (가공)",
+ "url": "https://github.com/DanielVasiliev/Parking-Game-v0",
+ "license": "CC0",
+ "attr": "optional: Poly Haven (polyhaven.com)",
+ "date": "2026-12-31",
+ "tags": "texture,cc0,webp,pbr,relief,cobble,asphalt,gravel,brick,roof,plaster,street,city,텍스처,거리,건물",
+ "notes": "**라이선스: CC0 1.0**(Poly Haven 원본 CC0) — 표기 불필요. 거리·건물 표면 8종(조약돌·큰 타일·아스팔트·자갈·점토 기와·회벽·벗겨진 회벽·벽돌)의 색(webp)과 요철(-relief.jpg), 색 없이 밝기만 담은 디테일 맵 2장. relief는 R·G 기울기 + B 높이/페인트량 커스텀 맵이라 일반 노멀맵 자리에 그대로 쓰면 안 됨.",
+ "preview": "preview.png",
+ "kind": "2D 텍스처",
+ "sample": ""
+}
